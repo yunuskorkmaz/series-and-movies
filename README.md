@@ -1,8 +1,21 @@
 # Series and Movies
 
-Dizi ve film listeleyen küçük bir React uygulaması. 2010 ve sonrası yapımları başlığa göre sıralar, her sayfada ilk 21 kaydı gösterir. Veri, StreamCo'nun `react-coding-challenge` örnek JSON beslemesinden alınır.
+Dizi ve film listeleyen küçük bir React uygulaması.
 
-## Kurulum
+## Özellikler
+
+- Ayrı dizi ve film sayfaları
+- 2010 ve sonrası yapımlar, başlığa göre sıralı ilk 21 kayıt
+- Yükleniyor ve hata durumları
+- Veri: StreamCo `react-coding-challenge` örnek JSON beslemesi
+
+## Teknolojiler
+
+React 16, React Router 5, SCSS, Create React App.
+
+## Kurulum ve çalıştırma
+
+`node-sass` 4 için Node 14 ya da altı gerekir.
 
 ```sh
 npm install
@@ -10,22 +23,15 @@ npm start      # http://localhost:3000
 npm run build
 ```
 
-`node-sass` 4 kullanıldığı için eski bir Node sürümü (14 veya altı) gerekir.
+## Test
 
-## Notlar
-
-- Küçük proje olduğu için CSS framework kullanılmadı.
-- Geliştirilebilecekler: daha iyi responsive uyum, 21 kayıttan sonrası için "daha fazla göster".
+Otomatik test yok.
 
 ## Ekran görüntüsü
 
-<!-- docs/screenshot.png ya da GIF ekleyin: ![Ekran görüntüsü](docs/screenshot.png) -->
+<!-- ![Ekran görüntüsü](docs/screenshot.png) -->
 _Eklenecek._
 
-## Teknolojiler
+## Durum ve lisans
 
-React 16, React Router 5, SCSS, Create React App.
-
-## Lisans
-
-Bu repoda lisans dosyası yok.
+Eski deneme projesi. Lisans dosyası yok.
