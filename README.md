@@ -1,70 +1,31 @@
-Bu proje `create-react-app` ile başlatıldı.
+# Series and Movies
 
-## Folder Structure
+Dizi ve film listeleyen küçük bir React uygulaması. 2010 ve sonrası yapımları başlığa göre sıralar, her sayfada ilk 21 kaydı gösterir. Veri, StreamCo'nun `react-coding-challenge` örnek JSON beslemesinden alınır.
 
-```
-app/
-	README.md
-	node_modules/
-	package.json
-	public/
-		index.html
-		favicon.ico
-	src/
-		assets/
-			img/
-			style/
-			svg/
-		components/
-			Button/
-				Button.js
-				button.scss
-			Cards/
-				Card.js
-				CardList.js
-				cards.scss
-			Content/
-				Content.js
-				content.scss
-			Footer/
-				Footer.js
-				footer.scss
-			Header/
-				Header.js
-				header.scss
-			ListPage/
-				ListPage.js
-			Main/
-				Main.js
-			PageHeader/
-				PageHeader.js
-				page-header.scss
-		helper/
-			withLoadingAndError.js
-		App.js
-		index.js
-		serviceWorker.js
+## Kurulum
+
+```sh
+npm install
+npm start      # http://localhost:3000
+npm run build
 ```
 
-### Çalıştırılabilir Script'ler
+`node-sass` 4 kullanıldığı için eski bir Node sürümü (14 veya altı) gerekir.
 
-`npm start`
+## Notlar
 
-Uygulamayı development modunda http://locahost:3000 adresinde ayağa kaldırır.
+- Küçük proje olduğu için CSS framework kullanılmadı.
+- Geliştirilebilecekler: daha iyi responsive uyum, 21 kayıttan sonrası için "daha fazla göster".
 
-`npm run build`
+## Ekran görüntüsü
 
-Uygulamayı production için hazır hale getirip ilgili dosyaları build klasörüne atar.
+<!-- docs/screenshot.png ya da GIF ekleyin: ![Ekran görüntüsü](docs/screenshot.png) -->
+_Eklenecek._
 
-### Kullanılan Dil Özellikleri
+## Teknolojiler
 
-- En son JavaScript standartlarını destekler.
-- node-sass ile SCSS dosyalarını destekler.
-- Routing için `react-router` ve `react-router-dom` destekler.
+React 16, React Router 5, SCSS, Create React App.
 
-### Detay
+## Lisans
 
-- Uygulamanın aşırı karmaşık yapısının olmaması ve sayda sayısının az olmasından dolayı `create-react-app` ile uygulama başlatım daha az zaman harcayarak kodlama bölümüne daha kısa bir zamanda geçtim.
-- CSS Framework kullanmadım çünkü daha hızlı projeyi bitirmemi sağlayabilirdi ama projenin boyutundan bir artış olurdu o maliyeti gereksiz buldum.
-- Responsive tarafında daha detaylı geliştirmeler ve tam uyumluluk yapılabilirdi.
-- Vaktim olsaydı 'Series' ve 'Movies' sayfalarında ilk 21 kayıt gösteriminin altında daha fazla göster butonu yerleştirip zaten rest servisten aldığımın elinde hazır olan data üzerinden gösterilmeyen kayıtları da gösterecek bir kod yazabilirdim.
+Bu repoda lisans dosyası yok.
